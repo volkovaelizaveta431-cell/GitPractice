@@ -1,0 +1,3 @@
+# GitPractice
+
+Training console application.

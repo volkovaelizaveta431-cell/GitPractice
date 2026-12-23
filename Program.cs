@@ -5,3 +5,4 @@ int first = 5;
 int second = 3;
 Console.WriteLine($"Sum: {first + second}");
 Console.WriteLine($"Difference: {first - second}");
+Console.WriteLine($"Product: {first * second}");

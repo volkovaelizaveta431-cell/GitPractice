@@ -1,5 +1,5 @@
-﻿Console.WriteLine("Git practice");
-Console.WriteLine("Version 2");
+Console.WriteLine("Git practice");
+Console.WriteLine("Version 3 local");
 
 int first = 5;
 int second = 3;
